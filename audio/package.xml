@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>audio</name>
+  <version>0.0.1</version>
+  <description>ROS2 audio</description>
+  <maintainer email="brianna.stan@icloud.com">Brianna-Alexandra Stan</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>std_msgs</depend>
+  <depend>interfaces</depend>
+  <exec_depend>python3-sounddevice-pip</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

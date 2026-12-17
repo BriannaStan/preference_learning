@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>video</name>
+  <version>0.0.1</version>
+  <description>RGB video capture and ZED gaze tracking</description>
+  <maintainer email="brianna.stan@icloud.com">Brianna-Alexandra Stan</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

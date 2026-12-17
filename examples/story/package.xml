@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>story</name>
+  <version>0.0.1</version>
+  <description>Story task for the Gemini Live dialogue pipeline</description>
+  <maintainer email="brianna.stan@icloud.com">Brianna-Alexandra Stan</maintainer>
+  <license>MIT</license>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>feedback</exec_depend>
+  <exec_depend>shutter_buttons</exec_depend>
+  <exec_depend>audio</exec_depend>
+  <exec_depend>behaviours</exec_depend>
+  <exec_depend>duplex</exec_depend>
+  <exec_depend>tts</exec_depend>
+  <exec_depend>micro_ros_agent</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
